@@ -1,5 +1,5 @@
 * [Setting up the Toolchain](/Setting-up-the-Toolchain)
-* [Generating Code from Queries](i/Generating-Code-from-Queries)
+* [Generating Code from Queries](/Generating-Code-from-Queries)
 * [Wiring the Client](Wiring-the-Client)
     * [Adding Authentication Support](/Adding-Authentication-Support)
     * [Adding Debugging Support](/Adding-Debugging-Support)
