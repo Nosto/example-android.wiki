@@ -1,0 +1,5 @@
+* [Generating Code from Queries](i/Generating-Code-from-Queries)
+* [Wiring the Client](Wiring-the-Client)
+    * [Adding Authentication Support](/Adding-Authentication-Support)
+    * [Adding Debugging Support](/Adding-Debugging-Support)
+    * [Adding Caching Support (Optional)](/Adding-Caching-Support-(Optional))
